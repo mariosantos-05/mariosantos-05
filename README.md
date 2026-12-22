@@ -36,6 +36,7 @@ Software Engineering • AI/ML • Autonomous Robotics • Systems
 
 ### Featured Projects
 
+- **[`specguard-mcp`](https://github.com/mariosantos-05/specguard-mcp)** — Deterministic temporal specification verifier with quantitative robustness margins, **Model Context Protocol (MCP 2.x) server**, FastAPI REST console, SQLite SHA-256 audit trail, AI diagnostics with deterministic fallback, `pytest` suite, Docker, and CI.
 - **[`leitor-exibidor-bytecode`](https://github.com/mariosantos-05/leitor-exibidor-bytecode)** — C++11 JVM bytecode viewer, disassembler, and full interpreter implementing **201 of 202 valid JVM opcodes**, with CMake, CTest, Java integration tests, and Doxygen docs.
 - **[`Redes_Computadores`](https://github.com/mariosantos-05/Redes_Computadores)** — Asynchronous Python (`asyncio`) P2P chat client featuring Rendezvous peer discovery, persistent TCP sessions, heartbeat (`PING/PONG`), auto-reconnection, CLI, and automated test suites.
 - **[`CBR-Work-2024`](https://github.com/mariosantos-05/CBR-Work-2024)** — Autonomous industrial robot (**Jabu**) awarded **3rd place at CBR RoboCup WORK 2024 – Petrobras** (C++/PlatformIO on Arduino Mega 2560 + Python/OpenCV/AprilTag on Raspberry Pi).
