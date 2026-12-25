@@ -3,7 +3,7 @@
 # Hi, I'm Mario Augusto Vieira dos Santos 👋
 
 **Computer Engineering @ University of Brasília (UnB)**  
-Software Engineering • AI/ML • Autonomous Robotics • Systems
+Software Engineering • AI Agents & ML • Full-Stack • Autonomous Robotics
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-santos--mario-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/santos-mario/)
 [![Email](https://img.shields.io/badge/Email-marioaugustov.s2%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:marioaugustov.s2@gmail.com)
@@ -28,14 +28,16 @@ Software Engineering • AI/ML • Autonomous Robotics • Systems
 | Area | Technologies |
 | :--- | :--- |
 | **Languages** | `Python` `C` `C++` `TypeScript` `JavaScript` `SQL` `Haskell` |
-| **AI & Robotics** | `PyTorch` `OpenCV` `NVIDIA Isaac Sim` `Machine Learning` `Formal Methods (LTL)` `Arduino` `Raspberry Pi` `PlatformIO` |
-| **Web & Databases** | `Next.js` `React` `HTML5` `CSS3` `MySQL` `SQLite` |
-| **Systems & Tools** | `Linux` `Bash` `Git` `GitHub` `CMake` `Jupyter` `LaTeX` |
+| **AI, Agents & Robotics** | `Gemini API` `MCP` `Zod` `PyTorch` `OpenCV` `NVIDIA Isaac Sim` `Machine Learning` `Formal Methods (LTL)` `Arduino` `Raspberry Pi` |
+| **Web, APIs & Data** | `Next.js` `React` `FastAPI` `REST APIs` `HTML5` `CSS3` `SQLite` `MySQL` |
+| **Systems & Tooling** | `Docker` `GitHub Actions` `Vitest` `Pytest` `Linux` `Bash` `Git` `CMake` `LaTeX` |
 
 ---
 
 ### Featured Projects
 
+- **[`hsk-mentor-ai`](https://github.com/mariosantos-05/hsk-mentor-ai)** ([Live Demo](https://hsk-mentor-ai.vercel.app/)) — Full-stack **Next.js + TypeScript** Mandarin **HSK 3.0** study studio serving **11,470 words** (Bands 1–9), deterministic daily rotations, a **Zod-validated AI Exam Teacher** (free-tier Gemini API + `$0` corpus fallback), and a live **2027 Brazil HSK Exam Radar** covering all 14 Brazilian Confucius Institutes synced via weekly GitHub Actions cron + Vitest CI.
+- **[`specguard-mcp`](https://github.com/mariosantos-05/specguard-mcp)** — Deterministic temporal specification verifier with quantitative robustness margins, **Model Context Protocol (MCP 2.x) server**, FastAPI REST console, SQLite SHA-256 audit trail, AI diagnostics with deterministic fallback, `pytest` suite, Docker, and CI.
 - **[`leitor-exibidor-bytecode`](https://github.com/mariosantos-05/leitor-exibidor-bytecode)** — C++11 JVM bytecode viewer, disassembler, and full interpreter implementing **201 of 202 valid JVM opcodes**, with CMake, CTest, Java integration tests, and Doxygen docs.
 - **[`Redes_Computadores`](https://github.com/mariosantos-05/Redes_Computadores)** — Asynchronous Python (`asyncio`) P2P chat client featuring Rendezvous peer discovery, persistent TCP sessions, heartbeat (`PING/PONG`), auto-reconnection, CLI, and automated test suites.
 - **[`CBR-Work-2024`](https://github.com/mariosantos-05/CBR-Work-2024)** — Autonomous industrial robot (**Jabu**) awarded **3rd place at CBR RoboCup WORK 2024 – Petrobras** (C++/PlatformIO on Arduino Mega 2560 + Python/OpenCV/AprilTag on Raspberry Pi).
